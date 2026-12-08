@@ -75,4 +75,4 @@ KCC 2026 논문 실험 코드. 검출 모델 6종 비교. `PyTorch` `Detectron2`
 
 ---
 
-📮 dlaeodbs1234@naver.com
+📮 limdy0109@naver.com
