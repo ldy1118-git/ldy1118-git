@@ -37,13 +37,13 @@
 bias를 빼면 학습이 안정된다는 PaLM·OLMo의 주장을 소형 모델로 검증했습니다. 추가 실험은 결과를 보기 전에 판정 기준을 문서로 남겼습니다. `PyTorch` `CIFAR-100`
 
 **[VISION-Instance-Seg](https://github.com/ldy1118-git/VISION-Instance-Seg)** — 산업 결함 인스턴스 세그멘테이션
-KCC 2026 논문의 실험 코드입니다. 검출 모델 6종을 비교했습니다. `PyTorch` `Detectron2` `mmdetection`
+KCC 2026 논문의 실험 코드입니다. 검출 모델 6종을 비교했습니다. `PyTorch`
 
 **AI 길벗** — 교통약자를 위한 음성 길안내 서비스 *(KT 디지털인재장학생 × 한국교통안전공단)*
-프론트엔드 화면 17개를 단독으로 개발했습니다. 백엔드가 준비되기 전에도 Mock 응답으로 먼저 개발할 수 있게 했습니다. `React` `Vite` `TypeScript`
+프론트엔드 화면 17개를 단독으로 개발했습니다. 백엔드가 준비되기 전에도 Mock 응답으로 먼저 개발할 수 있게 했습니다. `React` `TypeScript`
 
-**AI ETF 대회 운영 플랫폼** — Flask 풀스택
-제출, 채점, 리더보드를 갖춘 대회 사이트를 만들어 본선까지 운영했습니다. `Flask` `SQLAlchemy`
+**AI ETF 대회 운영 플랫폼** (단독 제작·운영)
+제출, 채점, 리더보드를 갖춘 대회 사이트를 만들어 본선까지 운영했습니다. `Flask`
 
 ---
 
@@ -71,9 +71,10 @@ KCC 2026 논문의 실험 코드입니다. 검출 모델 6종을 비교했습니
 
 ## 기술
 
-**연구·모델링** `Python` `PyTorch` `scikit-learn` `LightGBM` `TabPFN` `Detectron2` `mmdetection` `BGE-M3` `RAG/Chroma`
-**서비스** `React` `Vite` `TypeScript` `Next.js` `Flask` `SQLAlchemy` `Tailwind`
-**인프라** `Linux` `Docker` `JupyterHub` `cron` `cloudflared` `Git`
+**데이터 분석** `Python` `pandas` `NumPy` `Matplotlib` `seaborn`  
+**머신러닝·딥러닝** `scikit-learn` `LightGBM` `XGBoost` `PyTorch`  
+**프로젝트에서 사용** `React` `TypeScript` `Flask` `Docker` `JupyterHub` `Linux`  
+**AI 개발 도구** `Claude Code` `Codex CLI`
 
 ---
 
