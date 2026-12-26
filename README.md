@@ -71,7 +71,7 @@ KCC 2026 논문의 실험 코드입니다. 검출 모델 6종을 비교했습니
 
 ## 기술
 
-**데이터 분석** `Python` `pandas` `NumPy` `Matplotlib` `seaborn`  
+**데이터 분석** `Python` `pandas` `NumPy` `Matplotlib` `seaborn` `Tableau`  
 **머신러닝·딥러닝** `scikit-learn` `LightGBM` `XGBoost` `PyTorch`  
 **프로젝트에서 사용** `React` `TypeScript` `Flask` `Docker` `JupyterHub` `Linux`  
 **AI 개발 도구** `Claude Code` `Codex CLI`
